@@ -65,6 +65,8 @@ tcpdumpnot22 => [0, qq(sudo tcpdump -i eth0 -nn not port 22 and not icmp)],
 ################
 
 HOW LOOKS THE USER INTERFACE LIKE
+
+`
 +++ CONTROL01 CONTROL_tinyproxy.pl BEGIN +++
  1 [start]
  2 [stop]
@@ -82,7 +84,7 @@ HOW LOOKS THE USER INTERFACE LIKE
  . [toggle verbose]
  q [quit] # [license]
 +++ CONTROL01 CONTROL_tinyproxy.pl END +++
-
+`
 
 toggle verbose
 
